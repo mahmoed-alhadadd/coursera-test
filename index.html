@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Photography portfolio — landscape, portrait, and urban photography." />
+  <title>Jane Doe — Photography</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/lightbox.css" />
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <header class="site-header" id="site-header">
+    <nav class="nav" role="navigation" aria-label="Primary navigation">
+      <a href="#hero" class="nav__logo">Jane Doe</a>
+      <button
+        class="nav__toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+      <ul class="nav__links" id="nav-links" role="list">
+        <li><a href="#gallery" class="nav__link">Work</a></li>
+        <li><a href="#about"   class="nav__link">About</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ── 1. HERO ── -->
+    <section id="hero" class="hero" aria-label="Hero">
+      <div class="hero__media">
+        <img
+          src="https://picsum.photos/seed/heroland/1920/1080"
+          alt="Misty mountain landscape at golden hour"
+          class="hero__image"
+          fetchpriority="high"
+          width="1920"
+          height="1080"
+        />
+        <div class="hero__overlay" aria-hidden="true"></div>
+      </div>
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">Photography by</p>
+        <h1 class="hero__name reveal">Jane Doe</h1>
+        <p class="hero__tagline reveal">Light &amp; Silence</p>
+        <a href="#gallery" class="btn btn--ghost hero__cta reveal">View Work</a>
+      </div>
+      <a href="#gallery" class="hero__scroll-hint" aria-label="Scroll to portfolio">
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ── 2. GALLERY ── -->
+    <section id="gallery" class="gallery-section" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 class="section-title" id="gallery-title">Portfolio</h2>
+          <p class="section-subtitle">A selection of recent work</p>
+        </header>
+
+        <div class="gallery-filter reveal" role="tablist" aria-label="Filter gallery by category">
+          <button class="filter-btn filter-btn--active" role="tab" aria-selected="true"  data-filter="all">All</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="landscape">Landscape</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="portrait">Portrait</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="urban">Urban</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid" role="list" aria-label="Photo gallery"></div>
+      </div>
+    </section>
+
+    <!-- ── 3. ABOUT ── -->
+    <section id="about" class="about-section" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="about__image-wrap reveal">
+          <img
+            src="https://picsum.photos/seed/portraitme/800/1000"
+            alt="Jane Doe, photographer"
+            class="about__image"
+            loading="lazy"
+            width="800"
+            height="1000"
+          />
+        </div>
+        <div class="about__text">
+          <h2 class="section-title reveal" id="about-title">About</h2>
+          <p class="about__lead reveal">
+            I am a landscape and portrait photographer based in Portland, Oregon,
+            exploring the quiet space between light and shadow.
+          </p>
+          <p class="about__body reveal">
+            My work spans remote wilderness, intimate portraits, and the overlooked
+            geometry of urban life. I am drawn to moments of stillness — the pause
+            before a wave breaks, the last sliver of evening light on stone. Every
+            photograph is an attempt to hold time still, if only for a breath.
+          </p>
+          <ul class="about__stats reveal" role="list">
+            <li class="stat">
+              <span class="stat__number">12</span>
+              <span class="stat__label">Years</span>
+            </li>
+            <li class="stat">
+              <span class="stat__number">40+</span>
+              <span class="stat__label">Exhibitions</span>
+            </li>
+            <li class="stat">
+              <span class="stat__number">200+</span>
+              <span class="stat__label">Clients</span>
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn--dark reveal">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 4. CONTACT ── -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+
+        <div class="contact__info">
+          <h2 class="section-title reveal" id="contact-title">Contact</h2>
+          <p class="contact__intro reveal">
+            Available for commissions, exhibitions, and collaborations.
+          </p>
+          <address class="contact__address reveal">
+            <p>Portland, Oregon</p>
+            <a href="mailto:hello@janedoe.com">hello@janedoe.com</a>
+          </address>
+          <ul class="social-links reveal" role="list">
+            <li>
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+                </svg>
+                Instagram
+              </a>
+            </li>
+            <li>
+              <a href="#" class="social-link" aria-label="Behance">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M7.5 11.5c1.1 0 2-.9 2-2s-.9-2-2-2H3v4h4.5zm.5 1.5H3v4.5h5c1.1 0 2-.9 2-2s-.9-2.5-2-2.5zM15.5 9c-2.5 0-4.5 2-4.5 4.5s2 4.5 4.5 4.5c1.9 0 3.5-1.1 4.2-2.7h-2.2c-.3.5-.9.9-1.7 1-.9 0-1.8-.6-2-1.8h6.1c0-.2.1-.7.1-1C21 11 18.5 9 15.5 9zm-2 3.5c.2-1 1-1.7 2-1.7s1.8.7 2 1.7h-4zM9.5 7.5h5v-1h-5v1z"/>
+                </svg>
+                Behance
+              </a>
+            </li>
+            <li>
+              <a href="#" class="social-link" aria-label="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="3"/>
+                  <path d="M8 11v5M8 8v.5M12 16v-5m0 0c0-1 .8-2 2-2s2 1 2 2v5"/>
+                </svg>
+                LinkedIn
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate aria-label="Contact form">
+          <div class="form-group">
+            <label for="name" class="form-label">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="form-input"
+              required
+              autocomplete="name"
+              aria-required="true"
+              aria-describedby="name-error"
+            />
+            <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="form-input"
+              required
+              autocomplete="email"
+              aria-required="true"
+              aria-describedby="email-error"
+            />
+            <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              class="form-input form-input--textarea"
+              required
+              rows="5"
+              aria-required="true"
+              aria-describedby="message-error"
+            ></textarea>
+            <span class="form-error" id="message-error" role="alert" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn btn--dark form-submit">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── LIGHTBOX ── -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Photo viewer"
+    hidden
+  >
+    <button class="lightbox__close" aria-label="Close photo viewer">&times;</button>
+    <button class="lightbox__prev" aria-label="Previous photo">&#8592;</button>
+    <button class="lightbox__next" aria-label="Next photo">&#8594;</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="" alt="" />
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Jane Doe. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="js/gallery.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
